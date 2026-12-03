@@ -198,7 +198,7 @@ public class SiteUrlConverter extends DirectoryUrlConverter {
         try {
             path = localeUtil.setLanguage(path, request);
         } catch (NotFoundException nfe) {
-            log.warn(nfe); // WTF
+            log.debug(nfe);
             return Url.NOT;
         }
 
