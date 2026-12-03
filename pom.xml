@@ -10,7 +10,7 @@
   <artifactId>mmbase-mmsite</artifactId>
   <packaging>war</packaging>
   <name>MMBase MMSite webapp</name>
-  <version>1.1-SNAPSHOT</version>
+  <version>1.2-SNAPSHOT</version>
 
   <description>
     This application can help build a basic site with nice url's etc.
